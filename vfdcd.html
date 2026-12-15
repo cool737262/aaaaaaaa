@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; font-family: sans-serif; }
+  body { background: #e9ecf0; color: #1b2432; max-width: 960px; margin: 20px auto; padding: 0 15px; }
+  header, footer { display: flex; justify-content: space-between; align-items: center; padding: 15px 25px; }
+  header { background: #fff; }
+  nav a { margin: 0 12px; text-decoration: none; color: #333; font-size: 14px; }
+  .banner { background: #1c4987; color: #fff; padding: 35px 30px; margin: 18px 0; display: flex; justify-content: space-between; align-items: center; }
+  .banner p { opacity: .85; margin-top: 8px; font-size: 14px; }
+  .btn-lime { background: #c5df38; color: #1b2432; border: none; padding: 10px 24px; font-weight: bold; cursor: pointer; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 15px 0 25px; }
+  .card { background: #fff; padding: 14px; }
+  .img { height: 105px; background: #dde1e7; display: grid; place-items: center; margin-bottom: 12px; }
+  .buy { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+  .btn-blue { background: #1c4987; color: #fff; border: none; padding: 8px 22px; font-size: 12px; cursor: pointer; }
+  footer { background: #1c4987; color: #fff; font-size: 12px; }
+</style>
+</head>
+<body>
+
+<header>
+  <b>NOVA.</b>
+  <nav><a href="#">Главная</a><a href="#">Каталог</a><a href="#">Контакты</a></nav>
+  <span>Корзина (0)</span>
+</header>
+
+<section class="banner">
+  <div>
+    <h2>Техника для твоего ритма</h2>
+    <p>Новые устройства. Больше возможностей.</p>
+  </div>
+  <button class="btn-lime">В каталог</button>
+</section>
+
+<h3>Популярные товары</h3>
+<div class="grid">
+  <div class="card">
+    <div class="img"><svg width="60" height="50" fill="#465366"><path d="M12 10h36v4H12zm0 20h10v16H12zm36-10h6v18h-6z"/></svg></div>
+    <b>Наушники</b>
+    <div class="buy"><b>4 990 ₽</b><button class="btn-blue">В корзину</button></div>
+  </div>
+  <div class="card">
+    <div class="img"><svg width="90" height="40" fill="#465366"><rect width="90" height="40" rx="2"/><path fill="#dde1e7" d="M6 6h8v6H6zm12 0h8v6h-8zm12 0h8v6h-8zm12 0h8v6h-8zm12 0h8v6h-8zm12 0h8v6h-8zM6 16h8v6H6zm12 0h8v6h-8zm12 0h8v6h-8zm12 0h8v6h-8zm12 0h8v6h-8zm12 0h8v6h-8zM20 27h50v6H20z"/></svg></div>
+    <b>Клавиатура</b>
+    <div class="buy"><b>6 490 ₽</b><button class="btn-blue">В корзину</button></div>
+  </div>
+  <div class="card">
+    <div class="img"><svg width="34" height="52" fill="#465366"><rect width="34" height="52" rx="14"/><rect x="15" y="8" width="4" height="10" rx="2" fill="#dde1e7"/></svg></div>
+    <b>Мышь</b>
+    <div class="buy"><b>2 990 ₽</b><button class="btn-blue">В корзину</button></div>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 NOVA</span>
+  <span>Контакты • Поддержка</span>
+  <span></span>
+</footer>
+
+</body>
+</html>
